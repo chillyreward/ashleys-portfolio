@@ -5,22 +5,20 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        paper: '#EFE8DA',
-        sheet: '#F7F2E7',
-        ink: '#1D1913',
-        bark: '#3A2418',
-        clay: '#8A5A3C',
-        moss: '#3E5A3B',
-        rule: '#CFC3AE',
+        topsoil: '#1F120A',
+        humus: '#2E1B10',
+        loam: '#3D2616',
+        umber: '#6F4224',
+        clay: '#B97C4F',
+        sand: '#E7CFA8',
+        sprout: '#8FB56A',
       },
       fontFamily: {
-        display: ['"Fraunces Variable"', 'Georgia', 'serif'],
-        sans: ['"Inter Variable"', 'system-ui', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+        display: ['"Bricolage Grotesque Variable"', 'system-ui', 'sans-serif'],
+        sans: ['"Figtree Variable"', 'system-ui', 'sans-serif'],
       },
     },
   },
   plugins: [],
 };
-
 export default config;
