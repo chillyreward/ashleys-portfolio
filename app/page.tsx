@@ -161,7 +161,7 @@ export default function Home() {
               {hasEmail ? (
                 <a href={`mailto:${PROFILE.email}`} className={`${btn} bg-white text-plum hover:bg-lilac`}>{PROFILE.email}</a>
               ) : (
-                <p className="rounded-2xl bg-white px-5 py-3 text-plum">Contact details coming soon.</p>
+                <p className="max-w-md text-lg text-white/85">Email and links are on their way.</p>
               )}
               {links.map((l) => (
                 <a key={l.label} href={l.href} className={`${btn} border border-white/60 text-white hover:bg-white/10`}>{l.label}</a>
