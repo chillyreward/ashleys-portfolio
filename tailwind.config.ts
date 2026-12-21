@@ -5,13 +5,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        topsoil: '#1F120A',
-        humus: '#2E1B10',
-        loam: '#3D2616',
-        umber: '#6F4224',
-        clay: '#B97C4F',
-        sand: '#E7CFA8',
-        sprout: '#8FB56A',
+        paper: '#FBF7F3',
+        latte: '#EFE3D7',
+        cocoa: '#3A2216',
+        mocha: '#6B4430',
+        caramel: '#B07A52',
+        plum: '#4F2479',
+        violet: '#8E5CC8',
+        lilac: '#E6DAF5',
       },
       fontFamily: {
         display: ['"Bricolage Grotesque Variable"', 'system-ui', 'sans-serif'],

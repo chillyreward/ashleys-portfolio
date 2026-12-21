@@ -39,11 +39,11 @@ export function Roots() {
       viewBox="0 0 160 1000"
       preserveAspectRatio="none"
     >
-      <path {...common} d="M80 0 C 78 120, 96 200, 70 330 S 60 520, 84 640 S 70 860, 82 1000" stroke="#B97C4F" strokeWidth="3" />
-      <path {...common} d="M72 260 C 40 300, 30 340, 22 410" stroke="#6F4224" strokeWidth="2" />
-      <path {...common} d="M64 420 C 100 450, 120 480, 128 560" stroke="#6F4224" strokeWidth="2" />
-      <path {...common} d="M76 600 C 44 640, 36 690, 30 760" stroke="#6F4224" strokeWidth="2" />
-      <path {...common} d="M80 760 C 108 790, 124 830, 126 900" stroke="#6F4224" strokeWidth="2" />
+      <path {...common} d="M80 0 C 78 120, 96 200, 70 330 S 60 520, 84 640 S 70 860, 82 1000" stroke="#8E5CC8" strokeWidth="3" />
+      <path {...common} d="M72 260 C 40 300, 30 340, 22 410" stroke="#B07A52" strokeWidth="2" />
+      <path {...common} d="M64 420 C 100 450, 120 480, 128 560" stroke="#B07A52" strokeWidth="2" />
+      <path {...common} d="M76 600 C 44 640, 36 690, 30 760" stroke="#B07A52" strokeWidth="2" />
+      <path {...common} d="M80 760 C 108 790, 124 830, 126 900" stroke="#B07A52" strokeWidth="2" />
     </svg>
   );
 }

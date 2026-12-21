@@ -5,17 +5,17 @@
 @layer base {
   html { scroll-behavior: smooth; }
   body {
-    @apply bg-topsoil font-sans text-sand antialiased;
+    @apply bg-paper font-sans text-cocoa antialiased;
     font-size: 17px;
     line-height: 1.65;
   }
-  :focus-visible { outline: 2px solid #8FB56A; outline-offset: 3px; border-radius: 6px; }
-  ::selection { background: #B97C4F; color: #1F120A; }
+  :focus-visible { outline: 2px solid #8E5CC8; outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: #8E5CC8; color: #FFFFFF; }
 }
 
 .grain::after {
   content: '';
-  position: absolute; inset: 0; pointer-events: none; opacity: .07; mix-blend-mode: soft-light;
+  position: absolute; inset: 0; pointer-events: none; opacity: .05; mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
 
